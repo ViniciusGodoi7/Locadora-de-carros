@@ -1,0 +1,71 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-02-27T13:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v2023",
+  "resources": [
+    {
+      "_id": "req_listar_carros",
+      "parentId": "fld_carros",
+      "_type": "request",
+      "name": "Listar Carros",
+      "method": "GET",
+      "url": "http://localhost:3000/carros/listar",
+      "body": {}
+    },
+    {
+      "_id": "req_buscar_carro",
+      "parentId": "fld_carros",
+      "_type": "request",
+      "name": "Buscar Carro por ID",
+      "method": "GET",
+      "url": "http://localhost:3000/carros/buscar/1",
+      "body": {}
+    },
+    {
+      "_id": "req_cadastrar_carro",
+      "parentId": "fld_carros",
+      "_type": "request",
+      "name": "Cadastrar Carro",
+      "method": "POST",
+      "url": "http://localhost:3000/carros/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"marca\": \"Toyota\",\n  \"modelo\": \"Corolla\",\n  \"ano\": 2022,\n  \"placa\": \"ABC1234\"\n}"
+      }
+    },
+    {
+      "_id": "req_atualizar_carro",
+      "parentId": "fld_carros",
+      "_type": "request",
+      "name": "Atualizar Carro",
+      "method": "PUT",
+      "url": "http://localhost:3000/carros/atualizar/1",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"marca\": \"Honda\",\n  \"modelo\": \"Civic\",\n  \"ano\": 2023,\n  \"placa\": \"XYZ9876\"\n}"
+      }
+    },
+    {
+      "_id": "req_apagar_carro",
+      "parentId": "fld_carros",
+      "_type": "request",
+      "name": "Apagar Carro",
+      "method": "DELETE",
+      "url": "http://localhost:3000/carros/apagar/1",
+      "body": {}
+    },
+    {
+      "_id": "fld_carros",
+      "parentId": "wrk_carros",
+      "_type": "request_group",
+      "name": "Carros"
+    },
+    {
+      "_id": "wrk_carros",
+      "parentId": null,
+      "_type": "workspace",
+      "name": "API Locadora - Carros"
+    }
+  ]
+}

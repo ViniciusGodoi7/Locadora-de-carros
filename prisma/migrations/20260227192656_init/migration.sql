@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE `clientes` MODIFY `CPF` VARCHAR(191) NOT NULL;
